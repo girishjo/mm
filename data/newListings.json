@@ -1,26 +1,4 @@
 {
-  "INE1RY601016": {
-    "isin": "INE1RY601016",
-    "nseCode": "",
-    "bseCode": "364707",
-    "ticker": "CORE4",
-    "name": "Core4 Engineers Ltd",
-    "series": "MT",
-    "type": "SME",
-    "listingDate": "Fri, 30 Oct, 2026",
-    "exchanges": "BSE",
-    "issuePrice": 93,
-    "ltp": 78.12,
-    "lotSize": 1200,
-    "totalSecurities": 20683246,
-    "freeShares": 4350000,
-    "freeFloatPercentage": 21.03,
-    "amountOfIssueSize": 548100000,
-    "nseCircular": null,
-    "nseNoticeNo": null,
-    "bseCircular": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261029-32/20261029-32.pdf",
-    "bseNoticeNo": "20261029-32"
-  },
   "INE528L01027": {
     "isin": "INE528L01027",
     "nseCode": "EDELALTS",
