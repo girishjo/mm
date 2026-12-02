@@ -558,8 +558,8 @@
     "freeShares": null,
     "freeFloatPercentage": null,
     "amountOfIssueSize": null,
-    "nseCircular": null,
-    "nseNoticeNo": null,
+    "nseCircular": "https://nsearchives.nseindia.in/content/circulars/CML77703.zip",
+    "nseNoticeNo": "77703",
     "bseCircular": null,
     "bseNoticeNo": null
   },
