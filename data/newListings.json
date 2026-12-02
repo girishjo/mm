@@ -584,5 +584,27 @@
     "nseNoticeNo": null,
     "bseCircular": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261201-19/20261201-19.pdf",
     "bseNoticeNo": "20261201-19"
+  },
+  "INE0PJD01021": {
+    "isin": "INE0PJD01021",
+    "nseCode": "FOODLINK",
+    "bseCode": "",
+    "ticker": "FOODLINK",
+    "name": "Foodlink F&B Holdings (India) Limited",
+    "series": "EQ",
+    "type": "MainBoard",
+    "listingDate": "Thu, 03 Dec, 2026",
+    "exchanges": "NSE, BSE",
+    "issuePrice": 191,
+    "ltp": null,
+    "lotSize": 1,
+    "totalSecurities": 62350956,
+    "freeShares": 10388255,
+    "freeFloatPercentage": 16.66,
+    "amountOfIssueSize": null,
+    "nseCircular": "https://nsearchives.nseindia.in/content/circulars/CML77718.zip",
+    "nseNoticeNo": "77718",
+    "bseCircular": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261202-39/20261202-39.pdf",
+    "bseNoticeNo": "20261202-39"
   }
 }
