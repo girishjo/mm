@@ -558,7 +558,7 @@
     "listingDate": "Thu, 03 Dec, 2026",
     "exchanges": "NSE, BSE",
     "issuePrice": 191,
-    "ltp": null,
+    "ltp": 191.5,
     "lotSize": 1,
     "totalSecurities": 62350956,
     "freeShares": 10388255,
@@ -568,5 +568,27 @@
     "nseNoticeNo": "77718",
     "bseCircular": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261202-39/20261202-39.pdf",
     "bseNoticeNo": "20261202-39"
+  },
+  "INE2DGI01010": {
+    "isin": "INE2DGI01010",
+    "nseCode": "AIRPRO",
+    "bseCode": "",
+    "ticker": "AIRPRO",
+    "name": "Airpro Technology India Limited",
+    "series": "ST",
+    "type": "SME",
+    "listingDate": "Fri, 04 Dec, 2026",
+    "exchanges": "NSE",
+    "issuePrice": 99,
+    "ltp": null,
+    "lotSize": 1200,
+    "totalSecurities": 12501970,
+    "freeShares": 3600000,
+    "freeFloatPercentage": 28.8,
+    "amountOfIssueSize": null,
+    "nseCircular": "https://nsearchives.nseindia.in/content/circulars/CML77743.zip",
+    "nseNoticeNo": "77743",
+    "bseCircular": null,
+    "bseNoticeNo": null
   }
 }
