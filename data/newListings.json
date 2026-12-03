@@ -1,26 +1,4 @@
 {
-  "INE528L01027": {
-    "isin": "INE528L01027",
-    "nseCode": "EDELALTS",
-    "bseCode": "545008",
-    "ticker": "EDELALTS",
-    "name": "EAAA India Alternatives Limited",
-    "series": "EQ",
-    "type": "MainBoard",
-    "listingDate": "Mon, 02 Nov, 2026",
-    "exchanges": "NSE, BSE",
-    "issuePrice": 1665,
-    "ltp": 1727.05,
-    "lotSize": 1,
-    "totalSecurities": 64655246,
-    "freeShares": 5045046,
-    "freeFloatPercentage": 7.8,
-    "amountOfIssueSize": 12000000000,
-    "nseCircular": "https://nsearchives.nseindia.com/content/circulars/CML77192.zip",
-    "nseNoticeNo": "77192",
-    "bseCircular": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261030-39/20261030-39.pdf",
-    "bseNoticeNo": "20261030-39"
-  },
   "INE0ZCQ01019": {
     "isin": "INE0ZCQ01019",
     "nseCode": "BLSPOLY",
@@ -142,28 +120,6 @@
       "bandTo": "20",
       "dateEffectiveFrom": "Thu, 19 Nov, 2026"
     }
-  },
-  "INE817A01050": {
-    "isin": "INE817A01050",
-    "nseCode": "",
-    "bseCode": "532307",
-    "ticker": "MELSTAR",
-    "name": "Melstar Information Technologies Limited",
-    "series": "T",
-    "type": "MainBoard",
-    "listingDate": "Mon, 02 Nov, 2026",
-    "exchanges": "BSE",
-    "issuePrice": null,
-    "ltp": null,
-    "lotSize": 1,
-    "totalSecurities": null,
-    "freeShares": null,
-    "freeFloatPercentage": null,
-    "amountOfIssueSize": null,
-    "nseCircular": null,
-    "nseNoticeNo": null,
-    "bseCircular": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261102-42/20261102-42.pdf",
-    "bseNoticeNo": "20261102-42"
   },
   "INE2IXO01012": {
     "isin": "INE2IXO01012",
@@ -437,7 +393,7 @@
     "bseCode": "544956",
     "ticker": "JKSHAH",
     "name": "J.K.Shah Commerce Education Limited",
-    "series": "BE",
+    "series": "EQ",
     "type": "MainBoard",
     "listingDate": "Wed, 18 Nov, 2026",
     "exchanges": "NSE, BSE",
@@ -451,7 +407,13 @@
     "nseCircular": null,
     "nseNoticeNo": null,
     "bseCircular": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261116-19/20261116-19.pdf",
-    "bseNoticeNo": "20261116-19"
+    "bseNoticeNo": "20261116-19",
+    "bandChange": {
+      "series": "EQ",
+      "bandFrom": "5",
+      "bandTo": "20",
+      "dateEffectiveFrom": "Thu, 03 Dec, 2026"
+    }
   },
   "INE101P01016": {
     "isin": "INE101P01016",
@@ -588,7 +550,7 @@
   "INE0PJD01021": {
     "isin": "INE0PJD01021",
     "nseCode": "FOODLINK",
-    "bseCode": "",
+    "bseCode": "545033",
     "ticker": "FOODLINK",
     "name": "Foodlink F&B Holdings (India) Limited",
     "series": "EQ",
@@ -601,7 +563,7 @@
     "totalSecurities": 62350956,
     "freeShares": 10388255,
     "freeFloatPercentage": 16.66,
-    "amountOfIssueSize": null,
+    "amountOfIssueSize": 3607600000,
     "nseCircular": "https://nsearchives.nseindia.in/content/circulars/CML77718.zip",
     "nseNoticeNo": "77718",
     "bseCircular": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261202-39/20261202-39.pdf",
