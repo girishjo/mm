@@ -147,7 +147,13 @@
     "nseCircular": "https://nsearchives.nseindia.in/content/circulars/CML77703.zip",
     "nseNoticeNo": "77703",
     "bseCircular": null,
-    "bseNoticeNo": null
+    "bseNoticeNo": null,
+    "bandChange": {
+      "series": "SM",
+      "bandFrom": "5",
+      "bandTo": "10",
+      "dateEffectiveFrom": "Wed, 16 Dec, 2026"
+    }
   },
   "INE365C01031": {
     "isin": "INE365C01031",
@@ -652,8 +658,8 @@
     "amountOfIssueSize": 11835700000,
     "nseCircular": "https://nsearchives.nseindia.in/content/circulars/CML77994.zip",
     "nseNoticeNo": "77994",
-    "bseCircular": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261215-46/20261215-46.pdf",
-    "bseNoticeNo": "20261215-46"
+    "bseCircular": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261215-15/20261215-15.pdf",
+    "bseNoticeNo": "20261215-15"
   },
   "INE1V0J01013": {
     "isin": "INE1V0J01013",
