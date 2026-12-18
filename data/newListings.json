@@ -219,7 +219,13 @@
     "nseCircular": "https://nsearchives.nseindia.in/content/circulars/CML77743.zip",
     "nseNoticeNo": "77743",
     "bseCircular": null,
-    "bseNoticeNo": null
+    "bseNoticeNo": null,
+    "bandChange": {
+      "series": "SM",
+      "bandFrom": "5",
+      "bandTo": "20",
+      "dateEffectiveFrom": "Fri, 18 Dec, 2026"
+    }
   },
   "INE0HTK01014": {
     "isin": "INE0HTK01014",
@@ -785,8 +791,8 @@
     "ltp": 193,
     "lotSize": 1,
     "totalSecurities": 379934798,
-    "freeShares": 94358322,
-    "freeFloatPercentage": 24.84,
+    "freeShares": 55558378,
+    "freeFloatPercentage": 14.62,
     "amountOfIssueSize": 14183900000,
     "nseCircular": "https://nsearchives.nseindia.in/content/circulars/CML78001.zip",
     "nseNoticeNo": "78001",
@@ -809,7 +815,7 @@
     "totalSecurities": 17659262242,
     "freeShares": 1500456214,
     "freeFloatPercentage": 8.5,
-    "amountOfIssueSize": null,
+    "amountOfIssueSize": 33500000000,
     "nseCircular": "https://nsearchives.nseindia.in/content/circulars/CML78047.zip",
     "nseNoticeNo": "78047",
     "bseCircular": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-52/20261217-52.pdf",
@@ -831,7 +837,7 @@
     "totalSecurities": 548723634,
     "freeShares": 173021920,
     "freeFloatPercentage": 31.53,
-    "amountOfIssueSize": null,
+    "amountOfIssueSize": 13293600000,
     "nseCircular": "https://nsearchives.nseindia.in/content/circulars/CML78044.zip",
     "nseNoticeNo": "78044",
     "bseCircular": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-48/20261217-48.pdf",
@@ -842,7 +848,7 @@
     "nseCode": "",
     "bseCode": "545068",
     "ticker": "GOVIN",
-    "name": "GOVINDAH NUTRITION LIMITED Registered Office EB 258 Scheme No. 94, Near Bombay Hospital,  Indore-452010, Madhya Pradesh",
+    "name": "Govindah Nutrition Ltd",
     "series": "MT",
     "type": "SME",
     "listingDate": "Fri, 18 Dec, 2026",
