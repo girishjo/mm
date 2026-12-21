@@ -1,32 +1,4 @@
 {
-  "INE2OD001016": {
-    "isin": "INE2OD001016",
-    "nseCode": "JKSHAH",
-    "bseCode": "544956",
-    "ticker": "JKSHAH",
-    "name": "J.K.Shah Commerce Education Limited",
-    "series": "EQ",
-    "type": "MainBoard",
-    "listingDate": "Wed, 18 Nov, 2026",
-    "exchanges": "NSE, BSE",
-    "issuePrice": 10,
-    "ltp": 208.2,
-    "lotSize": 1,
-    "totalSecurities": 96506610,
-    "freeShares": null,
-    "freeFloatPercentage": null,
-    "amountOfIssueSize": null,
-    "nseCircular": null,
-    "nseNoticeNo": null,
-    "bseCircular": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261116-19/20261116-19.pdf",
-    "bseNoticeNo": "20261116-19",
-    "bandChange": {
-      "series": "EQ",
-      "bandFrom": "5",
-      "bandTo": "20",
-      "dateEffectiveFrom": "Thu, 03 Dec, 2026"
-    }
-  },
   "INE101P01016": {
     "isin": "INE101P01016",
     "nseCode": "CRYSTALCP",
@@ -150,9 +122,9 @@
     "bseNoticeNo": null,
     "bandChange": {
       "series": "SM",
-      "bandFrom": "5",
-      "bandTo": "10",
-      "dateEffectiveFrom": "Wed, 16 Dec, 2026"
+      "bandFrom": "10",
+      "bandTo": "5",
+      "dateEffectiveFrom": "Mon, 21 Dec, 2026"
     }
   },
   "INE365C01031": {
@@ -813,8 +785,8 @@
     "ltp": 14.72,
     "lotSize": 1,
     "totalSecurities": 17659262242,
-    "freeShares": 1500456214,
-    "freeFloatPercentage": 8.5,
+    "freeShares": 1417717948,
+    "freeFloatPercentage": 8.03,
     "amountOfIssueSize": 33500000000,
     "nseCircular": "https://nsearchives.nseindia.in/content/circulars/CML78047.zip",
     "nseNoticeNo": "78047",
@@ -835,8 +807,8 @@
     "ltp": 177.95,
     "lotSize": 1,
     "totalSecurities": 548723634,
-    "freeShares": 173021920,
-    "freeFloatPercentage": 31.53,
+    "freeShares": 57736392,
+    "freeFloatPercentage": 10.52,
     "amountOfIssueSize": 13293600000,
     "nseCircular": "https://nsearchives.nseindia.in/content/circulars/CML78044.zip",
     "nseNoticeNo": "78044",
