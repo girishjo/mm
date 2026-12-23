@@ -283,7 +283,7 @@
     "bseCode": "545045",
     "ticker": "MONOMARK",
     "name": "Monomark Engineering (India) Limited",
-    "series": "BE",
+    "series": "EQ",
     "type": "MainBoard",
     "listingDate": "Wed, 09 Dec, 2026",
     "exchanges": "NSE, BSE",
@@ -297,7 +297,13 @@
     "nseCircular": "https://nsearchives.nseindia.in/content/circulars/CML77837.zip",
     "nseNoticeNo": "77837",
     "bseCircular": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261208-21/20261208-21.pdf",
-    "bseNoticeNo": "20261208-21"
+    "bseNoticeNo": "20261208-21",
+    "bandChange": {
+      "series": "EQ",
+      "bandFrom": "5",
+      "bandTo": "20",
+      "dateEffectiveFrom": "Wed, 23 Dec, 2026"
+    }
   },
   "INE723K01026": {
     "isin": "INE723K01026",
@@ -936,5 +942,49 @@
     "nseNoticeNo": null,
     "bseCircular": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261221-40/20261221-40.pdf",
     "bseNoticeNo": "20261221-40"
+  },
+  "INE1C2101020": {
+    "isin": "INE1C2101020",
+    "nseCode": "SILLVERTON",
+    "bseCode": "545078",
+    "ticker": "SILLVERTON",
+    "name": "Sillverton Industries Limited",
+    "series": "EQ",
+    "type": "MainBoard",
+    "listingDate": "Wed, 23 Dec, 2026",
+    "exchanges": "NSE, BSE",
+    "issuePrice": 72,
+    "ltp": null,
+    "lotSize": 1,
+    "totalSecurities": 280982145,
+    "freeShares": 41319445,
+    "freeFloatPercentage": 14.71,
+    "amountOfIssueSize": 4250000000,
+    "nseCircular": "https://nsearchives.nseindia.in/content/circulars/CML78135.zip",
+    "nseNoticeNo": "78135",
+    "bseCircular": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-40/20261222-40.pdf",
+    "bseNoticeNo": "20261222-40"
+  },
+  "INE00MX01016": {
+    "isin": "INE00MX01016",
+    "nseCode": "SVATANTRA",
+    "bseCode": "545077",
+    "ticker": "SVATANTRA",
+    "name": "Svatantra Microfin Limited",
+    "series": "EQ",
+    "type": "MainBoard",
+    "listingDate": "Wed, 23 Dec, 2026",
+    "exchanges": "NSE, BSE",
+    "issuePrice": 110,
+    "ltp": null,
+    "lotSize": 1,
+    "totalSecurities": 927268749,
+    "freeShares": 189834084,
+    "freeFloatPercentage": 20.47,
+    "amountOfIssueSize": 21150000000,
+    "nseCircular": "https://nsearchives.nseindia.in/content/circulars/CML78131.zip",
+    "nseNoticeNo": "78131",
+    "bseCircular": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-28/20261222-28.pdf",
+    "bseNoticeNo": "20261222-28"
   }
 }
