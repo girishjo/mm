@@ -1,26 +1,4 @@
 {
-  "INE101P01016": {
-    "isin": "INE101P01016",
-    "nseCode": "CRYSTALCP",
-    "bseCode": "545031",
-    "ticker": "CRYSTALCP",
-    "name": "Crystal Crop Protection Limited",
-    "series": "EQ",
-    "type": "MainBoard",
-    "listingDate": "Thu, 26 Nov, 2026",
-    "exchanges": "NSE, BSE",
-    "issuePrice": 272,
-    "ltp": 277.85,
-    "lotSize": 1,
-    "totalSecurities": 163177583,
-    "freeShares": 11764869,
-    "freeFloatPercentage": 7.21,
-    "amountOfIssueSize": 4557200000,
-    "nseCircular": null,
-    "nseNoticeNo": null,
-    "bseCircular": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261125-34/20261125-34.pdf",
-    "bseNoticeNo": "20261125-34"
-  },
   "INE0Y9J01020": {
     "isin": "INE0Y9J01020",
     "nseCode": "HEGRAPHITE",
